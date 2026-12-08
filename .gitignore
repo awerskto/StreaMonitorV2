@@ -1,0 +1,15 @@
+__pycache__/
+downloads/
+*.log
+.env
+.venv
+venv*/
+.idea/
+config.json
+
+
+WIEDZA.md
+
+# The keys of StripChat are a cache of the session keys, not part of the project.
+stripchat_mouflon_keys.json
+stripchat_keys/
